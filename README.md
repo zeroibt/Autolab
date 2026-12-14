@@ -20,14 +20,24 @@ None of the data provided to the program is saved online or shared anywhere it i
 Requirements:
 
 python
+
+
 streamlit>=1.30
+
 pandas>=2.0
+
 numpy>=1.24
+
 scikit-learn>=1.3
+
 scipy>=1.10
+
 matplotlib>=3.7
+
 seaborn>=0.12
+
 joblib>=1.3
+
 
 Setup and Run Instruction:
 
